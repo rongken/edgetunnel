@@ -19,10 +19,12 @@
 104.16.231.253#美国圣何塞 联通
 mfa.gov.ua#三网CF
 saas.sin.fan#三网电信
+crocs.com.vn#亚州域名HK
+citysuper.com.hk#亚州域名HK2
 cloudflare.468123.xyz#三网自动
 ct.090227.xyz#电信优化
 cf.877774.xyz#美国_三网优化
 www.shopify.com:2053#电信2
 blog.646474.xyz:443#三网优化CF
-fn.130519.xyz#三网优化CF2
-cf.9999669.xyz#移动CF
+sasa.com#三网优化CF2
+tomleemusic.com.hk#移动CF
